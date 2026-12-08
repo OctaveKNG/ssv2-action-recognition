@@ -1,0 +1,11 @@
+# Python >= 3.10
+torch>=2.4
+torchvision>=0.19
+numpy
+pillow
+tqdm
+matplotlib
+opencv-contrib-python>=4.8   # TVL1 optical flow (scripts/compute_optical_flow.py)
+optuna>=3.0                  # tune.py
+pandas                       # export des trials Optuna
+pytest                       # tests/
